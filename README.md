@@ -1,12 +1,40 @@
-﻿# travel-web-crud
-Developed a simple travel website as a lecture assignment, integrating both backend and frontend technologies to provide a seamless
- user experience.
- Utilized Express.js to create a robust backend framework. Implemented simple CRUD operations to manage customer data registration,
- ensuring efficient data handling and storage.
- Employed React.js for the frontend framework, creating dynamic and responsive user interfaces. Styled the application using Bulma CSS
- to achieve a modern and clean design.
-**Technologies Used: Express.js, Node.js, React.js, Bulma CSS**
+# Travel Web CRUD
 
- **Image :**
-![dashboard web-travel](https://github.com/clavinorach/travel-web-crud/assets/143194377/724c759d-aef5-4d2a-8064-b8769d519d45)
-![form web-travel](https://github.com/clavinorach/travel-web-crud/assets/143194377/c60e1c22-b051-4c6a-9cf7-239b25bda537)
+A full-stack educational application with a React frontend and an Express REST backend for managing travel destinations and user records.
+
+## Stack
+
+React · Node.js · Express · Sequelize · MySQL · Argon2
+
+## Project structure
+
+- `frontend/` — React UI, pages and components
+- `backend/` — Express server, routes, controllers, Sequelize models and configuration
+
+## Run locally
+
+Requires Node.js and MySQL. Review the database configuration at `backend/config/database.js` and use local development credentials only.
+
+Terminal 1:
+
+```bash
+cd backend
+npm ci
+node index.mjs
+```
+
+The API runs on port 5000. Terminal 2:
+
+```bash
+cd frontend
+npm ci
+npm start
+```
+
+The frontend runs on port 3000. Dependency directories are intentionally excluded from Git; package manifests and lockfiles are the source of truth.
+
+## Core routes
+
+`GET /destinasi`, `GET /destinasi/:id`, `POST /destinasi`, `PATCH /destinasi/:id`, `GET /users`, `POST /users`.
+
+This is a legacy classroom project. Full integration testing requires a configured local database; this cleanup does not claim that a full runtime test was completed.
